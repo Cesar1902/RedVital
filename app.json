@@ -1,7 +1,7 @@
 {
   "expo": {
     "name": "RedVital",
-    "slug": "bolt-expo-nativewind",
+    "slug": "redvital",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
@@ -27,8 +27,11 @@
         "origin": false
       },
       "eas": {
-        "projectId": "33b6960b-3490-47d8-ba75-63c3e63f35fc"
+        "projectId": "a68576c6-1e97-4977-ab5f-f2f89ae06ebd"
       }
+    },
+    "android": {
+      "package": "com.taxtesboys.redvital"
     }
   }
 }
